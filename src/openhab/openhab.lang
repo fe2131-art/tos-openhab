@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the openHAB TOS 7 Docker application.
+# File name MUST be: openhab.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB 是一款为 TerraMaster NAS 打造的开源、与技术无关的智能家居自动化平台。通过插件连接不同厂商的设备和服务，在 Web 界面中创建自动化。基于 openHAB 官方 Docker 镜像打包（Eclipse Public License 2.0）。未预创建任何账户：首次启动时请在设置向导中创建管理员账户，并在此端口被他人访问之前完成。配置、用户数据和插件均保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。仅发布 Web 界面；UPnP 发现以及需要自身端口或主机网络的插件未预先配置。"
+
+[zh-hk]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB 是一款為 TerraMaster NAS 打造的開源、與技術無關的智能家居自動化平台。透過插件連接不同廠商的設備和服務，在 Web 介面中建立自動化。基於 openHAB 官方 Docker 映像打包（Eclipse Public License 2.0）。未預先建立任何帳戶：首次啟動時請在設定精靈中建立管理員帳戶，並在此連接埠被他人存取之前完成。設定、使用者資料和插件均保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。僅發布 Web 介面；UPnP 探索以及需要自身連接埠或主機網絡的插件未預先配置。"
+
+[en-us]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB is an open-source, technology-agnostic home automation platform for your TerraMaster NAS. Connect devices and services from different manufacturers through add-ons and build automations in the web interface. Packaged from the official openHAB Docker image (Eclipse Public License 2.0). No account is pre-created: on first start, create the administrator account in the setup wizard, and do so before others can reach the port. Configuration, user data and add-ons are stored in the TOS data folder, so back it up with the rest of your NAS data. Only the web interface is published; UPnP discovery and add-ons that need their own ports or host networking are not pre-wired."
+
+[ko-kr]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB는 TerraMaster NAS를 위한 오픈소스 기술 중립 스마트홈 자동화 플랫폼입니다. 애드온을 통해 다양한 제조사의 기기와 서비스를 연결하고 웹 인터페이스에서 자동화를 만드세요. 공식 openHAB Docker 이미지(Eclipse Public License 2.0)를 기반으로 패키징되었습니다. 미리 생성된 계정은 없습니다. 첫 실행 시 설정 마법사에서 관리자 계정을 만들되, 다른 사람이 포트에 접근하기 전에 완료하세요. 설정, 사용자 데이터, 애드온은 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요. 웹 인터페이스만 게시되며 UPnP 검색과 자체 포트나 호스트 네트워킹이 필요한 애드온은 미리 구성되어 있지 않습니다."
+
+[ja-jp]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB は TerraMaster NAS 向けのオープンソースで技術中立なホームオートメーションプラットフォームです。アドオンを通じて各メーカーのデバイスやサービスを接続し、Web 画面から自動化を作成できます。公式 openHAB Docker イメージ（Eclipse Public License 2.0）を基にパッケージ化しました。アカウントは事前に作成されていません。初回起動時にセットアップウィザードで管理者アカウントを作成してください。他の人がポートに到達する前に済ませることが重要です。設定・ユーザーデータ・アドオンは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。公開されるのは Web 画面のみで、UPnP ディスカバリーや専用ポート／ホストネットワークを必要とするアドオンは事前設定されていません。"
+
+[de-de]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB ist eine quelloffene, technologieunabhängige Plattform für Heimautomatisierung für Ihr TerraMaster NAS. Verbinden Sie Geräte und Dienste verschiedener Hersteller über Add-ons und erstellen Sie Automatisierungen in der Weboberfläche. Paketiert aus dem offiziellen openHAB-Docker-Image (Eclipse Public License 2.0). Es ist kein Konto vorkonfiguriert: Erstellen Sie beim ersten Start das Administratorkonto im Einrichtungsassistenten, bevor andere den Port erreichen können. Konfiguration, Nutzerdaten und Add-ons liegen im TOS-Datenordner, sichern Sie ihn also mit den übrigen NAS-Daten. Veröffentlicht wird nur die Weboberfläche; UPnP-Erkennung und Add-ons, die eigene Ports oder Host-Netzwerk benötigen, sind nicht vorkonfiguriert."
+
+[fr-fr]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB est une plateforme domotique open source et indépendante des technologies pour votre NAS TerraMaster. Connectez des appareils et services de différents fabricants via des extensions et créez des automatisations dans l'interface web. Empaqueté à partir de l'image Docker officielle d'openHAB (Eclipse Public License 2.0). Aucun compte n'est pré-créé : au premier démarrage, créez le compte administrateur dans l'assistant de configuration, avant que d'autres puissent atteindre le port. La configuration, les données utilisateur et les extensions sont stockées dans le dossier de données TOS, sauvegardez-le donc avec le reste de vos données NAS. Seule l'interface web est publiée ; la découverte UPnP et les extensions nécessitant leurs propres ports ou le réseau de l'hôte ne sont pas préconfigurées."
+
+[it-it]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB è una piattaforma di domotica open source e indipendente dalla tecnologia per il tuo NAS TerraMaster. Collega dispositivi e servizi di diversi produttori tramite componenti aggiuntivi e crea automazioni nell'interfaccia web. Pacchettizzato dall'immagine Docker ufficiale di openHAB (Eclipse Public License 2.0). Nessun account è pre-creato: al primo avvio crea l'account amministratore nella procedura guidata, prima che altri possano raggiungere la porta. Configurazione, dati utente e componenti aggiuntivi sono salvati nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. Viene pubblicata solo l'interfaccia web; la scoperta UPnP e i componenti che richiedono porte proprie o rete host non sono preconfigurati."
+
+[es-es]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB es una plataforma de domótica de código abierto e independiente de la tecnología para tu NAS TerraMaster. Conecta dispositivos y servicios de diferentes fabricantes mediante complementos y crea automatizaciones en la interfaz web. Empaquetado desde la imagen Docker oficial de openHAB (Eclipse Public License 2.0). No hay ninguna cuenta precreada: en el primer inicio, crea la cuenta de administrador en el asistente de configuración, antes de que otros puedan acceder al puerto. La configuración, los datos de usuario y los complementos se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de datos del NAS. Solo se publica la interfaz web; el descubrimiento UPnP y los complementos que necesitan puertos propios o red del host no están preconfigurados."
+
+[hu-hu]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "Az openHAB egy nyílt forráskódú, technológiafüggetlen otthonautomatizálási platform a TerraMaster NAS-ához. Bővítményeken keresztül csatlakoztassa a különböző gyártók eszközeit és szolgáltatásait, és készítsen automatizálásokat a webes felületen. A hivatalos openHAB Docker-képből csomagolva (Eclipse Public License 2.0). Nincs előre létrehozott fiók: az első indításkor hozza létre a rendszergazdai fiókot a beállítási varázslóban, mielőtt mások elérhetnék a portot. A konfiguráció, a felhasználói adatok és a bővítmények a TOS adatkönyvtárban tárolódnak, ezért mentse őket a NAS többi adatával együtt. Csak a webes felület kerül közzétételre; az UPnP-felderítés és a saját portot vagy gazdahálózatot igénylő bővítmények nincsenek előkonfigurálva."
+
+[pl-pl]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB to otwarta, niezależna od technologii platforma automatyki domowej dla Twojego NAS TerraMaster. Łącz urządzenia i usługi różnych producentów za pomocą dodatków i twórz automatyzacje w interfejsie webowym. Spakowane z oficjalnego obrazu Docker openHAB (Eclipse Public License 2.0). Żadne konto nie jest wstępnie utworzone: przy pierwszym uruchomieniu utwórz konto administratora w kreatorze konfiguracji, zanim inni uzyskają dostęp do portu. Konfiguracja, dane użytkownika i dodatki są przechowywane w folderze danych TOS, więc twórz jego kopie zapasowe wraz z resztą danych NAS. Publikowany jest tylko interfejs webowy; wykrywanie UPnP oraz dodatki wymagające własnych portów lub sieci hosta nie są wstępnie skonfigurowane."
+
+[tr-tr]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB, TerraMaster NAS'ınız için açık kaynaklı, teknolojiden bağımsız bir ev otomasyonu platformudur. Farklı üreticilerin cihaz ve hizmetlerini eklentiler aracılığıyla bağlayın ve web arayüzünde otomasyonlar oluşturun. Resmi openHAB Docker imajından paketlenmiştir (Eclipse Public License 2.0). Önceden oluşturulmuş hesap yoktur: ilk başlatmada kurulum sihirbazında yönetici hesabını, başkaları porta ulaşmadan önce oluşturun. Yapılandırma, kullanıcı verileri ve eklentiler TOS veri klasöründe saklanır, bu yüzden NAS verilerinizin geri kalanıyla birlikte yedekleyin. Yalnızca web arayüzü yayınlanır; UPnP keşfi ve kendi portlarına veya ana bilgisayar ağına ihtiyaç duyan eklentiler önceden yapılandırılmamıştır."
+
+[ru-ru]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB — это платформа домашней автоматизации с открытым исходным кодом, не зависящая от технологий, для вашего NAS TerraMaster. Подключайте устройства и сервисы разных производителей через дополнения и создавайте автоматизации в веб-интерфейсе. Собрано из официального образа Docker openHAB (Eclipse Public License 2.0). Учётная запись заранее не создана: при первом запуске создайте учётную запись администратора в мастере настройки, прежде чем другие смогут получить доступ к порту. Конфигурация, пользовательские данные и дополнения хранятся в папке данных TOS, поэтому резервируйте её вместе с остальными данными NAS. Публикуется только веб-интерфейс; обнаружение UPnP и дополнения, которым нужны собственные порты или сеть хоста, заранее не настроены."
+
+[pt-pt]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "O openHAB é uma plataforma de automação doméstica de código aberto e independente de tecnologia para o seu NAS TerraMaster. Ligue dispositivos e serviços de diferentes fabricantes através de complementos e crie automatizações na interface web. Empacotado a partir da imagem Docker oficial do openHAB (Eclipse Public License 2.0). Nenhuma conta é pré-criada: no primeiro arranque, crie a conta de administrador no assistente de configuração, antes que outros possam aceder à porta. A configuração, os dados do utilizador e os complementos são guardados na pasta de dados TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. Apenas a interface web é publicada; a descoberta UPnP e os complementos que precisam das suas próprias portas ou da rede do anfitrião não estão pré-configurados."
+
+[cs-cz]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB je open-source, technologicky nezávislá platforma domácí automatizace pro váš NAS TerraMaster. Připojujte zařízení a služby různých výrobců prostřednictvím doplňků a vytvářejte automatizace ve webovém rozhraní. Zabaleno z oficiálního Docker obrazu openHAB (Eclipse Public License 2.0). Žádný účet není předem vytvořen: při prvním spuštění vytvořte účet správce v průvodci nastavením, než se k portu dostanou ostatní. Konfigurace, uživatelská data a doplňky jsou uloženy ve složce dat TOS, zálohujte ji tedy spolu se zbytkem dat NAS. Publikováno je pouze webové rozhraní; zjišťování UPnP a doplňky vyžadující vlastní porty nebo síť hostitele nejsou předkonfigurovány."
+
+[da-dk]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB er en open source, teknologi-uafhængig platform til hjemmeautomation til din TerraMaster NAS. Tilslut enheder og tjenester fra forskellige producenter via tilføjelser, og opbyg automatiseringer i webgrænsefladen. Pakket fra det officielle openHAB Docker-image (Eclipse Public License 2.0). Ingen konto er oprettet på forhånd: Opret administratorkontoen i installationsguiden ved første start, før andre kan nå porten. Konfiguration, brugerdata og tilføjelser gemmes i TOS-data-mappen, så sikkerhedskopier den sammen med resten af dine NAS-data. Kun webgrænsefladen publiceres; UPnP-opdagelse og tilføjelser, der har brug for egne porte eller værtsnetværk, er ikke forudkonfigureret."
+
+[nl-nl]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB is een open-source, technologie-onafhankelijk platform voor huisautomatisering voor uw TerraMaster NAS. Verbind apparaten en diensten van verschillende fabrikanten via add-ons en bouw automatiseringen in de webinterface. Verpakt vanuit de officiële openHAB Docker-image (Eclipse Public License 2.0). Er is geen account vooraf aangemaakt: maak bij de eerste start het beheerdersaccount aan in de installatiewizard, voordat anderen de poort kunnen bereiken. Configuratie, gebruikersgegevens en add-ons worden opgeslagen in de TOS-gegevensmap, maak er dus een back-up van samen met de rest van uw NAS-gegevens. Alleen de webinterface wordt gepubliceerd; UPnP-ontdekking en add-ons die eigen poorten of hostnetwerk nodig hebben, zijn niet vooraf geconfigureerd."
+
+[nb-no]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB er en åpen kildekode, teknologi-uavhengig plattform for hjemmeautomasjon for din TerraMaster NAS. Koble til enheter og tjenester fra ulike produsenter via tillegg og bygg automatiseringer i webgrensesnittet. Pakket fra det offisielle openHAB Docker-bildet (Eclipse Public License 2.0). Ingen konto er opprettet på forhånd: opprett administratorkontoen i oppsettveiviseren ved første oppstart, før andre kan nå porten. Konfigurasjon, brukerdata og tillegg lagres i TOS-datamappen, så ta sikkerhetskopi av den sammen med resten av NAS-dataene dine. Bare webgrensesnittet publiseres; UPnP-oppdagelse og tillegg som trenger egne porter eller vertsnettverk er ikke forhåndskonfigurert."
+
+[sv-se]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB är en öppen källkod, teknikoberoende plattform för hemautomation för din TerraMaster NAS. Anslut enheter och tjänster från olika tillverkare via tillägg och bygg automationer i webbgränssnittet. Paketerat från den officiella openHAB Docker-avbildningen (Eclipse Public License 2.0). Inget konto är förskapat: skapa administratörskontot i installationsguiden vid första start, innan andra kan nå porten. Konfiguration, användardata och tillägg lagras i TOS-datamappen, säkerhetskopiera den alltså tillsammans med resten av dina NAS-data. Endast webbgränssnittet publiceras; UPnP-upptäckt och tillägg som behöver egna portar eller värdnätverk är inte förkonfigurerade."
+
+[el-gr]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "Το openHAB είναι μια πλατφόρμα αυτοματισμού σπιτιού ανοιχτού κώδικα, ανεξάρτητη από τεχνολογία, για το TerraMaster NAS σας. Συνδέστε συσκευές και υπηρεσίες από διαφορετικούς κατασκευαστές μέσω πρόσθετων και δημιουργήστε αυτοματισμούς στη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker του openHAB (Eclipse Public License 2.0). Δεν υπάρχει προδημιουργημένος λογαριασμός: κατά την πρώτη εκκίνηση, δημιουργήστε τον λογαριασμό διαχειριστή στον οδηγό εγκατάστασης, πριν άλλοι φτάσουν στη θύρα. Η διαμόρφωση, τα δεδομένα χρήστη και τα πρόσθετα αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Δημοσιεύεται μόνο η διεπαφή ιστού· η ανακάλυψη UPnP και τα πρόσθετα που χρειάζονται δικές τους θύρες ή δίκτυο κεντρικού υπολογιστή δεν είναι προρυθμισμένα."
+
+[ro-ro]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB este o platformă de automatizare a locuinței cu sursă deschisă, independentă de tehnologie, pentru NAS-ul dvs. TerraMaster. Conectați dispozitive și servicii de la diferiți producători prin suplimente și creați automatizări în interfața web. Împachetat din imaginea Docker oficială openHAB (Eclipse Public License 2.0). Niciun cont nu este pre-creat: la prima pornire, creați contul de administrator în expertul de configurare, înainte ca alții să poată ajunge la port. Configurația, datele utilizatorului și suplimentele sunt stocate în folderul de date TOS, așa că faceți backup împreună cu restul datelor NAS. Doar interfața web este publicată; descoperirea UPnP și suplimentele care au nevoie de porturi proprii sau rețea gazdă nu sunt preconfigurate."
+
+[th-th]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB เป็นแพลตฟอร์มระบบอัตโนมัติในบ้านแบบโอเพนซอร์สและไม่ผูกกับเทคโนโลยี สำหรับ NAS TerraMaster ของคุณ เชื่อมต่ออุปกรณ์และบริการจากผู้ผลิตต่าง ๆ ผ่านส่วนเสริม และสร้างระบบอัตโนมัติในเว็บอินเทอร์เฟซ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ openHAB (Eclipse Public License 2.0) ไม่มีบัญชีที่สร้างไว้ล่วงหน้า: เมื่อเริ่มครั้งแรก ให้สร้างบัญชีผู้ดูแลในตัวช่วยตั้งค่า ก่อนที่ผู้อื่นจะเข้าถึงพอร์ตได้ การตั้งค่า ข้อมูลผู้ใช้ และส่วนเสริมจะถูกเก็บในโฟลเดอร์ข้อมูล TOS ดังนั้นสำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือ เผยแพร่เฉพาะเว็บอินเทอร์เฟซเท่านั้น การค้นหา UPnP และส่วนเสริมที่ต้องใช้พอร์ตของตนเองหรือเครือข่ายโฮสต์ไม่ได้ตั้งค่าไว้ล่วงหน้า"
+
+[vi-vn]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB là nền tảng tự động hóa nhà ở mã nguồn mở, không phụ thuộc công nghệ, dành cho NAS TerraMaster của bạn. Kết nối thiết bị và dịch vụ từ các nhà sản xuất khác nhau qua tiện ích bổ sung và xây dựng tự động hóa trong giao diện web. Đóng gói từ hình ảnh Docker chính thức của openHAB (Eclipse Public License 2.0). Không có tài khoản nào được tạo sẵn: khi khởi động lần đầu, hãy tạo tài khoản quản trị viên trong trình hướng dẫn cài đặt, trước khi người khác có thể truy cập cổng. Cấu hình, dữ liệu người dùng và tiện ích bổ sung được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần dữ liệu NAS còn lại. Chỉ giao diện web được công bố; khám phá UPnP và các tiện ích cần cổng riêng hoặc mạng máy chủ không được cấu hình sẵn."
+
+[id-id]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB adalah platform otomasi rumah sumber terbuka yang tidak bergantung pada teknologi untuk NAS TerraMaster Anda. Hubungkan perangkat dan layanan dari berbagai produsen melalui add-on dan bangun otomasi di antarmuka web. Dikemas dari image Docker resmi openHAB (Eclipse Public License 2.0). Tidak ada akun yang dibuat sebelumnya: pada saat pertama kali dijalankan, buat akun administrator di wizard penyiapan, sebelum orang lain dapat menjangkau port. Konfigurasi, data pengguna, dan add-on disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. Hanya antarmuka web yang diterbitkan; penemuan UPnP dan add-on yang membutuhkan port sendiri atau jaringan host tidak dikonfigurasi sebelumnya."
+
+[ar-sa]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB هي منصة أتمتة منزلية مفتوحة المصدر ومستقلة عن التقنية لجهاز TerraMaster NAS الخاص بك. صِل الأجهزة والخدمات من مختلف الشركات المصنعة عبر الإضافات وأنشئ الأتمتة في واجهة الويب. مُجمّعة من صورة Docker الرسمية لـ openHAB (Eclipse Public License 2.0). لا يوجد حساب مُنشأ مسبقًا: عند أول تشغيل، أنشئ حساب المسؤول في معالج الإعداد، قبل أن يتمكن الآخرون من الوصول إلى المنفذ. تُحفظ الإعدادات وبيانات المستخدم والإضافات في مجلد بيانات TOS، لذا انسخه احتياطيًا مع بقية بيانات NAS. تُنشر واجهة الويب فقط؛ اكتشاف UPnP والإضافات التي تحتاج إلى منافذ خاصة أو شبكة المضيف غير مُعدّة مسبقًا."
+
+[he-il]
+name = "openHAB"
+auth = "__PUBLISHER__"
+descript = "openHAB היא פלטפורמת אוטומציה ביתית בקוד פתוח, שאינה תלויה בטכנולוגיה, עבור ה-NAS של TerraMaster. חברו מכשירים ושירותים מיצרנים שונים באמצעות תוספים ובנו אוטומציות בממשק האינטרנט. נארז מתמונת ה-Docker הרשמית של openHAB (Eclipse Public License 2.0). לא נוצר חשבון מראש: בהפעלה הראשונה, צרו את חשבון המנהל באשף ההתקנה, לפני שאחרים יוכלו להגיע לפורט. התצורה, נתוני המשתמש והתוספים נשמרים בתיקיית הנתונים של TOS, לכן גבו אותה יחד עם שאר נתוני ה-NAS. רק ממשק האינטרנט מפורסם; גילוי UPnP ותוספים הזקוקים לפורטים משלהם או לרשת המארח אינם מוגדרים מראש."

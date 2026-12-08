@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official openHAB image, latest stable release 5.2.5
+    # (Debian variant; the plain version tag).
+    image: openhab/openhab:5.2.5
+    container_name: __APP_ID__
+    hostname: openhab
+    restart: unless-stopped
+    volumes:
+      # The image declares three volumes. Empty conf/userdata
+      # folders are safe: the entrypoint initializes them from
+      # the image's bundled dist/ copies on first start.
+      # Back the whole TOS data folder up with the rest of
+      # the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data/conf:/openhab/conf
+      - /Volume1/DockerAppData/__APP_ID__/data/userdata:/openhab/userdata
+      - /Volume1/DockerAppData/__APP_ID__/data/addons:/openhab/addons
+    # Web interface only (port 8080 inside the container).
+    # The image also exposes 8443 (HTTPS), 5007 and 8101
+    # (Karaf console); none are published (single-port
+    # policy, same as the other apps). UPnP discovery needs
+    # host networking and is not pre-wired; add-ons that
+    # need their own ports are not pre-wired either. The
+    # .lang discloses this in all 26 languages.
+    ports:
+      - "18122:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User, and its
+    # entrypoint is designed to start as root: it creates
+    # the openhab user (USER_ID/GROUP_ID, 9001 by default),
+    # initializes the volumes, chowns /openhab and then the
+    # stock Cmd (su-exec openhab tini -s ./start.sh) drops
+    # to that user, so the server itself runs unprivileged.
+    # Forcing a user: would break the entrypoint's
+    # assumptions (same reasoning as ioBroker #45).
+    # No command: override — the image's own Entrypoint
+    # (/entrypoint) plus stock Cmd boot the server as-is.
+    # No credentials are packaged and no account is
+    # pre-created: on first start the web setup wizard asks
+    # the user to create the administrator account. Until
+    # that is done, anyone who can reach the port could
+    # create it first, so the .lang tells the user to
+    # complete the wizard promptly on the local network.
+    healthcheck:
+      # The image ships its own HEALTHCHECK (curl -f on the
+      # web root); the compose repeats the same probe with
+      # the port written literally (the draw.io #35
+      # pattern). First start initializes the volumes and
+      # the Karaf runtime is slow to come up, so the start
+      # period is 300s.
+      test: ["CMD", "/bin/sh", "-c", "curl -f http://localhost:8080/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 300s
+
+x-app-meta:
+  web:
+    port: 18122
+    protocol: http
